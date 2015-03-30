@@ -17,7 +17,7 @@ This script requires a web server (tested: Apache) with PHP installed (tested: 5
 
 # Screenshots
 
-_The interface:_
+_The query interface:_
 
 ![](http://labs.polsys.net/tools/instagram/tagnet/ihe_form.png)
 
