@@ -17,10 +17,10 @@ This script requires a web server (tested: Apache) with PHP installed (tested: 5
 
 # Screenshots
 
-## The interface:
+### The interface:
 
 ![](http://labs.polsys.net/tools/instagram/tagnet/ihe_form.png)
 
-## The results:
+### The results:
 
 ![](http://labs.polsys.net/tools/instagram/tagnet/ihe_resultscreen.png)
