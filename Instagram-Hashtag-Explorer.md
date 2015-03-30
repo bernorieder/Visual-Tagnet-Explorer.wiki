@@ -14,3 +14,11 @@ This script requires a web server (tested: Apache) with PHP installed (tested: 5
 - make sure that the server has the permissions to write to the directory;
 - register the script with Instagram (https://instagram.com/developer/clients/manage/) and make sure that the website URL is your public directory (e.g. http://yourserver.com/instagram/) and the redirect URI points to success.php (e.g. http://yourserver.com/instagram/success.php);
 - copy the client ID and client secret to conf_example.php and rename it to conf.php;
+
+# Screenshots
+
+The interface:
+![](http://labs.polsys.net/tools/instagram/tagnet/ihe_form.png)
+
+The results:
+![](http://labs.polsys.net/tools/instagram/tagnet/ihe_results.png)
