@@ -1,3 +1,5 @@
+# Introduction
+
 Instagram Hashtag Explorer is a small script that connects to the Instagram API with a user's credentials, retrieves the latest media tagged with a specified term, and creates:
 - a co-tag network (GDF format) to analyze in gephi
 - a tabular file with data on the retrieved media
@@ -5,3 +7,10 @@ Instagram Hashtag Explorer is a small script that connects to the Instagram API 
 
 This uses the PHP Instagram API wrapper by Christian Metz (https://github.com/cosenary/Instagram-PHP-API).
 
+# Installation
+
+This script requires a web server (tested: Apache) with PHP installed (tested: 5.3 and 5.4). The basic steps to install the script are: 
+- download all the files and move them to a publicly accessible directory in your server environment (e.g. http://yourserver.com/instagram/);
+- make sure that the server has the permissions to write to the directory;
+- register the script with Instagram (https://instagram.com/developer/clients/manage/) and make sure that the website URL is your public directory (e.g. http://yourserver.com/instagram/) and the redirect URI points to success.php (e.g. http://yourserver.com/instagram/success.php);
+- copy the client ID and client secret to conf_example.php and rename it to conf.php;
