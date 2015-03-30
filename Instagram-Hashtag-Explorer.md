@@ -21,6 +21,6 @@ _The interface:_
 
 ![](http://labs.polsys.net/tools/instagram/tagnet/ihe_form.png)
 
-_The results:_
+_The results page:_
 
 ![](http://labs.polsys.net/tools/instagram/tagnet/ihe_resultscreen.png)
