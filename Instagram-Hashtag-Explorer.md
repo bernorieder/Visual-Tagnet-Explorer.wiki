@@ -18,7 +18,9 @@ This script requires a web server (tested: Apache) with PHP installed (tested: 5
 # Screenshots
 
 The interface:
+
 ![](http://labs.polsys.net/tools/instagram/tagnet/ihe_form.png)
 
 The results:
+
 ![](http://labs.polsys.net/tools/instagram/tagnet/ihe_results.png)
