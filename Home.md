@@ -9,7 +9,7 @@ A small script that connects to the Instagram API with a user's credentials, ret
 
 This script is written and maintained by [Bernhard Rieder](http://rieder.polsys.net), Associate Professor in [Media Studies](http://mediastudies.nl) at the [University of Amsterdam](http://uva.nl) and researcher at the [Digital Methods Initiative](https://www.digitalmethods.net).
 
-This script uses the [PHP Instagram API wrapper](https://github.com/cosenary/Instagram-PHP-API) by Christian Metz.
+It uses uses the [PHP Instagram API wrapper](https://github.com/cosenary/Instagram-PHP-API) by Christian Metz.
 
 ### Installation
 
