@@ -5,7 +5,7 @@ A small script that connects to the Instagram API with a user's credentials, ret
 - a tabular file with information on the users related to those media (additional information is retrieved via [this](https://instagram.com/developer/endpoints/users/#get_users) API call;
 - a co-tag file (GDF format) to analyze e.g. in gephi;
 
-This script uses the PHP Instagram API wrapper by Christian Metz (https://github.com/cosenary/Instagram-PHP-API).
+This script uses the [PHP Instagram API wrapper](https://github.com/cosenary/Instagram-PHP-API) by Christian Metz.
 
 ### Installation
 
