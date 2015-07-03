@@ -17,7 +17,7 @@ You do not have to install this software to use it. There is a running version [
 
 This script requires a web server (tested: Apache) with PHP installed (tested: 5.3 and 5.4). The basic steps to install the script are: 
 - download all the files and move them to a publicly accessible directory in your server environment (e.g. http://yourserver.com/instagram/);
-- make sure that the server has the permissions to write to the directory;
+- make sure that the script has the permissions to write to the directory;
 - register the script with Instagram (https://instagram.com/developer/clients/manage/) and make sure that the website URL is your public directory (e.g. http://yourserver.com/instagram/) and the redirect URI points to success.php (e.g. http://yourserver.com/instagram/success.php);
 - copy the client ID and client secret to conf_example.php and rename it to conf.php;
 
