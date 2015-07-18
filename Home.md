@@ -29,7 +29,7 @@ If this does not work, please contact your institution's tech support for help a
 
 _The query interface:_
 
-![](http://labs.polsys.net/tools/instagram/tagnet/ihe_form.png)
+![](http://labs.polsys.net/tools/instagram/tagnet/ihe_input.png)
 
 _The results page:_
 
