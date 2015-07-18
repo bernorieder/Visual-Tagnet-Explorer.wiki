@@ -1,9 +1,11 @@
 ### Introduction
 
-A small script that connects to the Instagram API with a user's credentials, retrieves the latest media tagged with a specified term (via [this](https://instagram.com/developer/endpoints/tags/#get_tags_media_recent) API call), and creates:
+Instagram Hashtag Explorer is a small script that connects to the Instagram API with a user's credentials, retrieves either the latest media tagged with a specified term (via [this](https://instagram.com/developer/endpoints/tags/#get_tags_media_recent) API call) or media around a particular location (via [this](https://instagram.com/developer/endpoints/media/#get_media_search) API call), and creates:
 - a tabular file containing a list of media with losts of meta-information;
 - a tabular file with information on the users related to those media (additional information is retrieved via [this](https://instagram.com/developer/endpoints/users/#get_users) API call;
 - a co-tag file (GDF format) to analyze e.g. in gephi;
+
+This tool is meant for researching and requires familiarity with tools for data analysis.
 
 ### Credits
 
@@ -17,7 +19,7 @@ You do not have to install this software to use it. There is a running version [
 
 This script requires a web server (tested: Apache on Linux) with PHP installed (tested: 5.3 and 5.4). The basic steps to install the script are: 
 - download all the files and move them to a publicly accessible directory in your server environment (e.g. http://yourserver.com/instagram/);
-- make sure that the script has the permissions to write to the directory;
+- in the same directory create a folder named "data" and make sure that the script has the permissions to write to it;
 - register the script with Instagram (https://instagram.com/developer/clients/manage/) and make sure that the website URL is your public directory (e.g. http://yourserver.com/instagram/) and the redirect URI points to success.php (e.g. http://yourserver.com/instagram/success.php);
 - copy the client ID and client secret to conf_example.php and rename it to conf.php;
 
