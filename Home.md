@@ -1,6 +1,6 @@
 ### Introduction
 
-Instagram Hashtag Explorer is a small script that connects to the Instagram API with a user's credentials, retrieves either the latest media tagged with a specified term (via [this](https://instagram.com/developer/endpoints/tags/#get_tags_media_recent) API call) or media around a particular location (via [this](https://instagram.com/developer/endpoints/media/#get_media_search) API call), and creates:
+Instagram Hashtag Explorer is a small script that connects to the Instagram API with a user's credentials, retrieves either the latest media tagged with a specified term (via the [tags/../media/recent](https://instagram.com/developer/endpoints/tags/#get_tags_media_recent) API call) or media around a particular location (via the [media/search](https://instagram.com/developer/endpoints/media/#get_media_search) API call), and creates:
 - a tabular file containing a list of media with losts of meta-information;
 - a tabular file with information on the users related to those media (additional information is retrieved via [this](https://instagram.com/developer/endpoints/users/#get_users) API call;
 - a co-tag file (GDF format) to analyze e.g. in gephi;
