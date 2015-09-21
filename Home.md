@@ -5,7 +5,7 @@ Instagram Hashtag Explorer is a small script that connects to the Instagram API 
 - a tabular file with information on the users related to those media (additional information is retrieved via [this](https://instagram.com/developer/endpoints/users/#get_users) API call;
 - a co-tag file (GDF format) to analyze e.g. in gephi;
 
-This tool is meant for research and requires familiarity with tools for data analysis.
+This tool is meant for research and requires familiarity with tools for data analysis. For a more thorough introduction, check out this [video](https://www.youtube.com/watch?v=o07aUKdRv0g).
 
 ### Credits
 
